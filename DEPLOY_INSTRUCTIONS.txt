@@ -1,0 +1,68 @@
+🚀 GUIDE DE DÉPLOIEMENT RAPIDE - ASC Landing Page
+
+═══════════════════════════════════════════════════════════════
+
+OPTION 1 : DÉPLOIEMENT DIRECT (SANS GITHUB) - LE PLUS RAPIDE
+═══════════════════════════════════════════════════════════════
+
+1. Ouvrez votre terminal dans le dossier ASC
+2. Exécutez cette commande :
+   
+   vercel
+
+3. Suivez les instructions :
+   - Appuyez sur Entrée pour continuer
+   - Connectez-vous avec votre compte Vercel (ou créez-en un gratuitement)
+   - Appuyez sur Entrée pour accepter les paramètres par défaut
+   - Votre site sera déployé en 2-3 minutes !
+
+4. Vous recevrez une URL comme : https://asc-landing-xyz.vercel.app
+   Partagez cette URL avec votre ami ! 🎉
+
+═══════════════════════════════════════════════════════════════
+
+OPTION 2 : DÉPLOIEMENT AVEC GITHUB (RECOMMANDÉ)
+═══════════════════════════════════════════════════════════════
+
+1. Créez un compte GitHub : https://github.com (gratuit)
+
+2. Créez un nouveau repository sur GitHub (ex: "asc-landing")
+
+3. Dans votre terminal, exécutez :
+   
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git branch -M main
+   git remote add origin https://github.com/VOTRE_USERNAME/asc-landing.git
+   git push -u origin main
+
+   (Remplacez VOTRE_USERNAME par votre nom d'utilisateur GitHub)
+
+4. Allez sur https://vercel.com/new
+5. Cliquez sur "Import Git Repository"
+6. Sélectionnez votre repository
+7. Cliquez sur "Deploy"
+8. C'est tout ! 🎉
+
+═══════════════════════════════════════════════════════════════
+
+AVANTAGES DU PLAN GRATUIT VERCEL :
+═══════════════════════════════════════════════════════════════
+
+✅ 100 GB de bande passante par mois
+✅ Déploiements illimités
+✅ HTTPS automatique
+✅ URL personnalisée (ex: asc.vercel.app)
+✅ Pas de carte bancaire requise
+✅ Déploiement automatique à chaque push (si GitHub)
+
+═══════════════════════════════════════════════════════════════
+
+BESOIN D'AIDE ?
+═══════════════════════════════════════════════════════════════
+
+Si vous avez des problèmes :
+- Documentation Vercel : https://vercel.com/docs
+- Support : support@vercel.com
+
